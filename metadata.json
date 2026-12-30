@@ -1,0 +1,6 @@
+{
+  "name": "Accademia di Acquerello Creativo™",
+  "description": "Oltre 150 progetti guidati, 10 libri digitali, certificato di completamento e 7 bonus per imparare l'acquerello da zero al tuo ritmo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
